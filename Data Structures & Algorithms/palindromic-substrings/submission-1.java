@@ -1,0 +1,18 @@
+class Solution {
+    public int countSubstrings(String s) {
+        for (int i = 0; i < s.length; i++) {
+            count += expandcenter(s, i, 1);
+            count += expandcenter(s, i, i + 1);
+        }
+        return count;
+    }
+
+    public expandcenter(String s, int left, int right) {
+        int total = 0;
+        while (left > 0 && right < s length(), s.charAt(left) == s.charAt(right)) {
+            left++;
+            right--;
+        }
+        return total;
+    }
+}
